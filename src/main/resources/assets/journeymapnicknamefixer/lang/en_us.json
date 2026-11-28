@@ -1,0 +1,13 @@
+{
+  "itemGroup.journeymapnicknamefixer": "Example Mod Tab",
+  "block.journeymapnicknamefixer.example_block": "Example Block",
+  "item.journeymapnicknamefixer.example_item": "Example Item",
+
+  "journeymapnicknamefixer.configuration.title": "JourneyMap Nickname Fixer Configs",
+  "journeymapnicknamefixer.configuration.section.journeymapnicknamefixer.common.toml": "JourneyMap Nickname Fixer Configs",
+  "journeymapnicknamefixer.configuration.section.journeymapnicknamefixer.common.toml.title": "JourneyMap Nickname Fixer Configs",
+  "journeymapnicknamefixer.configuration.items": "Item List",
+  "journeymapnicknamefixer.configuration.logDirtBlock": "Log Dirt Block",
+  "journeymapnicknamefixer.configuration.magicNumberIntroduction": "Magic Number Text",
+  "journeymapnicknamefixer.configuration.magicNumber": "Magic Number"
+}
